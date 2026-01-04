@@ -31,4 +31,4 @@ Aunque la interfaz solo muestra el contador, la lógica interna sigue estos paso
 3. El número en pantalla se incrementará automáticamente y verás un mensaje de confirmación.
 
 ---
-*Práctica 12: Sensores en Android - Detección de sacudidas.*
+AUTORA: Silvia García Bouza 
